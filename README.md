@@ -1,37 +1,34 @@
-# ⚡ Data Structures & Algorithms (Java)
+# Data Structures and Algorithms (Java)
 
-Welcome to my dedicated DSA repository. This space tracks my journey of implementing custom data structures from scratch, building core algorithmic logic, and preparing for technical problem-solving.
+A structured log of my Data Structures and Algorithms practice in Java. Rather than chasing high problem counts per topic, this repository focuses on understanding core patterns, writing clean implementations, and building steady consistency.
 
----
+## Focus Areas
 
-## 🛠️ Tech Stack & Tools
-- **Language:** Java (JDK 17+)
-- **IDE:** VS Code / IntelliJ IDEA
-- **Platform:** LeetCode
+* **Arrays & Strings** — traversal, prefix sums, subarray logic
+* **Two Pointers & Sliding Window** — range optimization and linear-time scans
+* **Hashing** — frequency tracking and fast lookups
+* **Binary Search** — sorted search spaces and monotonic conditions
+* **Recursion** — base cases, state transitions, and call-stack tracing
 
----
+*(More topics will be added as I progress through them.)*
 
-## 📚 Syllabus & Topics Covered
+## How I Approach Each Problem
 
-| Folder Name | Key Concepts & Algorithmic Patterns | Status |
-| :--- | :--- | :---: |
-| `01-arrays` | Traversal, Two-Pointer technique, Prefix Sum, Sliding Window | 🔄 In Progress |
-| `02-binary-search` | Search space reduction, lower/upper bounds, rotated arrays | ⏳ Up Next |
-| `03-sorting` | Bubble, Selection, Insertion, Merge Sort, Quick Sort | ⏳ Up Next |
-| `04-recursion` | Base cases, call stacks, subset generation, backtracking | ⏳ Up Next |
+1. **Understand the constraints:** Check input size, edge cases, and expected time/space bounds before writing code.
+2. **Work through examples by hand:** Trace small inputs and dry-run logic step by step.
+3. **Start with a clear baseline:** Get a working solution first, then optimize time or space where needed.
+4. **Analyze complexity:** Note time and space complexity for each solution.
 
----
+## Repository Structure
 
-## 🎯 Semester 1 Target: 100 LeetCode Problems
+Solutions are grouped by topic using `PascalCase` Java filenames:
 
-- [ ] **Arrays & Strings:** 0 / 45
-- [ ] **Binary Search:** 0 / 20
-- [ ] **Basic Recursion:** 0 / 20
-- [ ] **Sorting Algorithms:** 0 / 15
+```text
+├── arrays/
+├── binary-search/
+└── ...
+```
 
----
+## Goal
 
-## 📈 Methodology
-1. Trace logic and variable states on paper before coding.
-2. Implement custom solutions in raw Java using primary language constructs.
-3. Analyze time ($\mathcal{O}$) and space complexities for every algorithm.
+Build strong problem-solving fundamentals through consistent, deliberate practice over time.
